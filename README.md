@@ -113,3 +113,7 @@ Voice-guided indoor navigation for visually impaired users. Spoken requests beco
 
 Salesforce Platform Developer I · Platform App Builder · Administrator · AI Associate<br/>
 Databricks Certified Fundamentals · JPMorgan Chase Software Engineering (Forage simulation)
+
+<br/>
+
+<div align="center"><sub>The banner and activity graphics are generated in this repo (<code>assets/</code>, <code>.github/workflows/</code>). Released under the <a href="./LICENSE">MIT License</a>.</sub></div>
