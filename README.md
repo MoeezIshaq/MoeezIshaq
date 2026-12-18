@@ -18,6 +18,29 @@ I study Computer Science and Business at **Wilfrid Laurier University** (3.9 GPA
 
 <br/>
 
+<div align="center">
+
+<img src="./profile-3d-contrib/profile-night-view.svg" alt="3D view of my GitHub contributions over the past year" width="70%" />
+
+</div>
+
+<br/>
+
+## Stack
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=python,ts,js,java,r,graphql&perline=6" alt="Python, TypeScript, JavaScript, Java, R, GraphQL" />
+<img src="https://skillicons.dev/icons?i=react,nodejs,spring,fastapi&perline=4" alt="React, Node.js, Spring Boot, FastAPI" />
+<img src="https://skillicons.dev/icons?i=mongodb,postgres,mysql,supabase&perline=4" alt="MongoDB, PostgreSQL, MySQL, Supabase" />
+<img src="https://skillicons.dev/icons?i=tensorflow,aws,azure,kubernetes,docker&perline=5" alt="TensorFlow, AWS, Azure, Kubernetes, Docker" />
+
+<sub>Databricks · PySpark · pandas · NumPy · LangChain · RAG · Atlas Vector Search · IBM MQ · OpenShift · CI/CD<br/>Claude Code · GitHub Copilot · Cursor · Devin · MCP</sub>
+
+</div>
+
+<br/>
+
 ## Experience
 
 **AI Engineer Co-op** · Royal Bank of Canada, Toronto · *Sep 2026 – Dec 2026*
@@ -65,26 +88,9 @@ Voice-guided indoor navigation for visually impaired users. Spoken requests beco
 
 <br/>
 
-## Stack
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=python,ts,js,java,r,graphql&perline=6" alt="Python, TypeScript, JavaScript, Java, R, GraphQL" />
-<img src="https://skillicons.dev/icons?i=react,nodejs,spring,fastapi&perline=4" alt="React, Node.js, Spring Boot, FastAPI" />
-<img src="https://skillicons.dev/icons?i=mongodb,postgres,mysql,supabase&perline=4" alt="MongoDB, PostgreSQL, MySQL, Supabase" />
-<img src="https://skillicons.dev/icons?i=tensorflow,aws,azure,kubernetes,docker&perline=5" alt="TensorFlow, AWS, Azure, Kubernetes, Docker" />
-
-<sub>Databricks · PySpark · pandas · NumPy · LangChain · RAG · Atlas Vector Search · IBM MQ · OpenShift · CI/CD<br/>Claude Code · GitHub Copilot · Cursor · Devin · MCP</sub>
-
-</div>
-
-<br/>
-
 ## Activity
 
 <div align="center">
-
-<img src="./profile-3d-contrib/profile-night-view.svg" alt="3D view of my GitHub contributions over the past year" width="100%" />
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./profile-art/snake-dark.svg" />
