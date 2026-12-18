@@ -80,6 +80,27 @@ Voice-guided indoor navigation for visually impaired users. Spoken requests beco
 
 <br/>
 
+## Activity
+
+<div align="center">
+
+<img src="./profile-3d-contrib/profile-night-view.svg" alt="3D view of my GitHub contributions over the past year" width="100%" />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile-art/snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./profile-art/snake.svg" />
+  <img alt="Snake eating my GitHub contribution graph" src="./profile-art/snake.svg" width="100%" />
+</picture>
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=MoeezIshaq&show_icons=true&hide_border=true&bg_color=0d1117&title_color=22d3ee&icon_color=22d3ee&text_color=c9d1d9" alt="GitHub stats" />
+<img height="165" src="https://streak-stats.demolab.com?user=MoeezIshaq&hide_border=true&background=0d1117&ring=22d3ee&fire=22d3ee&currStreakLabel=22d3ee&sideLabels=c9d1d9&currStreakNum=c9d1d9&sideNums=c9d1d9&dates=8b949e" alt="GitHub streak" />
+
+<sub>Public activity only. Most of my co-op work lives in private repositories.</sub>
+
+</div>
+
+<br/>
+
 ## Education and certifications
 
 **Wilfrid Laurier University**, B.Sc. Computer Science and BBA (double degree), 2023–2028. GPA 3.9 / 4.0, Dean's List.
