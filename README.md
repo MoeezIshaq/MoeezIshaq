@@ -1,8 +1,8 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:07111f,55:0b3a53,100:0e7490&text=Moeez%20Ishaq&fontColor=f8fafc&fontSize=60&fontAlignY=38&desc=Software%20%26%20AI%20Engineer&descColor=a5f3fc&descSize=22&descAlignY=60&animation=fadeIn" alt="Moeez Ishaq, Software and AI Engineer" />
+<img width="100%" src="./assets/banner.svg" alt="Moeez Ishaq, Software and AI Engineer" />
 
 <div align="center">
 
-[![Currently](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&pause=1500&color=22D3EE&center=true&vCenter=true&width=700&lines=Payment-routing+systems+at+RBC;AI+developer+tooling;LLM-powered+automation+and+RAG;Computer+Science+%26+BBA+%C2%B7+Wilfrid+Laurier)](https://moeezishaq.com)
+[![Focus areas](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&pause=1500&color=22D3EE&center=true&vCenter=true&width=700&lines=Built+payment-routing+systems+at+RBC;AI+developer+tooling;LLM-powered+automation+and+RAG;Computer+Science+%26+BBA+%C2%B7+Wilfrid+Laurier)](https://moeezishaq.com)
 
 [**Portfolio**](https://moeezishaq.com) &nbsp;·&nbsp; [**LinkedIn**](https://linkedin.com/in/moeez-ishaq) &nbsp;·&nbsp; [**Résumé**](https://moeezishaq.com/Moeez%20Ishaq%20-%20Resume.pdf) &nbsp;·&nbsp; [**Email**](mailto:moeezishaq.dev@gmail.com)
 
@@ -10,7 +10,7 @@
 
 <br/>
 
-I'm an AI Engineer Co-op at **RBC**, building a Java/Spring Boot engine to replace the legacy Fircosoft payment-routing system behind roughly **$40T in annual wire transfers**. Before that: LLM pipelines for security remediation and API documentation, and large-scale data ingestion on Databricks and Azure.
+I spent two co-op terms at **RBC**, most recently as an AI Engineer working on a Java/Spring Boot engine to replace the legacy Fircosoft payment-routing system behind roughly **$40T in annual wire transfers**. Before that I built LLM pipelines for security remediation and API documentation, and large-scale data ingestion on Databricks and Azure.
 
 I study Computer Science and Business at **Wilfrid Laurier University** (3.9 GPA, Dean's List) and like solving real user problems with measurable results.
 
@@ -20,11 +20,12 @@ I study Computer Science and Business at **Wilfrid Laurier University** (3.9 GPA
 
 ## Experience
 
-**AI Engineer Co-op** · Royal Bank of Canada, Toronto · *Sep 2026 – present*
+**AI Engineer Co-op** · Royal Bank of Canada, Toronto · *Sep 2026 – Dec 2026*
 - Built a log-replay pipeline with an IBM MQ capture tool that diffs 29 copybook fields against legacy replies. It matched **6,030 of 6,058 payments (99.5%)** across 19 production logs.
 - Caught two rule-engine bugs (exact-vs-contains matching, an unparsed `IN` operator) by testing ~1,500 exit rules in a ~5,600-rule vendor set, reaching 0 failures.
 - Built a Spec Kit extension with 16 lifecycle hooks that auto-captures token, cost and duration data across 8 SDLC phases and syncs to GA4.
 - Contributed to an adoption portal (FastAPI, React, MongoDB) that scores 15,000+ repositories across 6 adoption tiers.
+- Worked on the Java/Spring Boot replacement for the Fircosoft payment-routing system, implementing correspondent-bank routing logic from copybook inputs.
 
 **Software Engineer Co-op** · Royal Bank of Canada, Toronto · *Jan 2026 – Apr 2026*
 - Automated documentation for **47 internal APIs** with an LLM pipeline that publishes to Confluence via MCP, supporting an AI initiative estimated to save ~$700K a year.
@@ -41,12 +42,16 @@ I study Computer Science and Business at **Wilfrid Laurier University** (3.9 GPA
 
 ### [Lab Chain-of-Custody Agent](https://github.com/SarimEkram/Custody-OS)
 *Agents in Context Hackathon 2026, MongoDB*
+
 An AI custody agent for forensic and clinical labs. Every action is auditable through an insert-only MongoDB Atlas ledger with a real-time kill switch, and a RAG audit engine lets staff search custody records in plain English. 43 FastAPI endpoints, Atlas Vector Search over 1024-dimension embeddings.
+
 `Python` `FastAPI` `MongoDB Atlas` `React` `TypeScript`
 
 ### [AI-Powered Navigation Assistant](https://github.com/emaadqazi/NexHacks2025)
 *NexHacks 2026, Carnegie Mellon University*
+
 Voice-guided indoor navigation for visually impaired users. Spoken requests become step-by-step routes through Gemini and ElevenLabs, and live voice alerts fire within 2 seconds of an obstacle being detected.
+
 `TypeScript` `React` `Gemini` `ElevenLabs` `Overshoot AI`
 
 ### More
@@ -67,9 +72,9 @@ Voice-guided indoor navigation for visually impaired users. Spoken requests beco
 <img src="https://skillicons.dev/icons?i=python,ts,js,java,r,graphql&perline=6" alt="Python, TypeScript, JavaScript, Java, R, GraphQL" />
 <img src="https://skillicons.dev/icons?i=react,nodejs,spring,fastapi&perline=4" alt="React, Node.js, Spring Boot, FastAPI" />
 <img src="https://skillicons.dev/icons?i=mongodb,postgres,mysql,supabase&perline=4" alt="MongoDB, PostgreSQL, MySQL, Supabase" />
-<img src="https://skillicons.dev/icons?i=tensorflow,pandas,databricks,aws,azure,kubernetes,docker&perline=7" alt="TensorFlow, Pandas, Databricks, AWS, Azure, Kubernetes, Docker" />
+<img src="https://skillicons.dev/icons?i=tensorflow,aws,azure,kubernetes,docker&perline=5" alt="TensorFlow, AWS, Azure, Kubernetes, Docker" />
 
-<sub>PySpark · LangChain · RAG · Atlas Vector Search · IBM MQ · OpenShift · CI/CD<br/>Claude Code · GitHub Copilot · Cursor · Devin · MCP</sub>
+<sub>Databricks · PySpark · pandas · NumPy · LangChain · RAG · Atlas Vector Search · IBM MQ · OpenShift · CI/CD<br/>Claude Code · GitHub Copilot · Cursor · Devin · MCP</sub>
 
 </div>
 
@@ -81,7 +86,3 @@ Voice-guided indoor navigation for visually impaired users. Spoken requests beco
 
 Salesforce Platform Developer I · Platform App Builder · Administrator · AI Associate<br/>
 Databricks Certified Fundamentals · JPMorgan Chase Software Engineering (Forage simulation)
-
-<br/>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=1&color=0e7490" alt="" />
